@@ -1,0 +1,140 @@
+/**
+ * @file: prathmesh.config.ts
+ * @author: Prathmesh Mane
+ * @alias: Patya
+ * @summary: Electronics Engineer + Java Developer + Creative Builder
+ */
+
+// --------------------------------------------------
+// 1. CORE TECH STACK
+// --------------------------------------------------
+
+const TECH_STACK = {
+
+  programming: [
+    "C",
+    "Java",
+    "JavaScript"
+  ],
+
+  frontend: [
+    "HTML",
+    "React.js",
+    "Vite",
+  ],
+
+  design: [
+    "Figma",
+    "Canva",
+    "UI/UX Design"
+  ],
+
+  engineering: [
+    "MATLAB",
+    "AutoCAD",
+    "Electronics Hardware"
+  ]
+};
+
+// --------------------------------------------------
+// 2. ENGINEERING PROJECTS
+// --------------------------------------------------
+
+class ProjectLab {
+   * Piezoelectric Electricity Shoes
+   * @semester 2
+   */
+  public piezoShoes() {
+
+    const principle = "Piezoelectric Effect";
+    const output = "Electricity from walking";
+
+    return { principle, output };
+  }
+
+  /**
+   * Solar Electric Car Model
+   */
+  public solarCar() {
+
+    const energy = "Solar Panel";
+    const objective = "Renewable Energy Vehicle";
+
+    return { energy, objective };
+  }
+
+  /**
+   * Personal Portfolio Website
+   */
+  public portfolio() {
+
+    const stack = ["React", "UI Animation", "Interactive Windows"];
+    const design = "macOS Style Interface";
+
+    return { stack, design };
+  }
+}
+
+// --------------------------------------------------
+// 3. ACHIEVEMENTS
+// --------------------------------------------------
+
+interface Achievement {
+
+  title: string
+  event: string
+}
+
+const achievements: Achievement[] = [
+
+  {
+    title: "NLMO Olympiad Rank 8",
+    event: "National Level Maths Olympiad"
+  },
+
+  {
+    title: "MATLAB Certification",
+    event: "Technical Certification"
+  },
+
+  {
+    title: "TCS iON Certification",
+    event: "Industry Certification"
+  }
+];
+
+// --------------------------------------------------
+// 4. EDUCATION
+// --------------------------------------------------
+
+const education = new Map<string, string>([
+
+  ["VIT University", "B.Tech Electronics & Telecommunication"],
+  ["Goal", "Full Stack  Developer"]
+]);
+
+// --------------------------------------------------
+// 5. CURRENT STATUS
+// --------------------------------------------------
+
+const user = {
+
+  name: "Prathmesh Mane",
+  alias: "Patya",
+
+  role: [
+    "Electronics Engineer",
+    "Java Developer",
+    "UI Designer"
+  ],
+
+  learning: [
+    "Data Structures & Algorithms",
+    "Java OOP",
+    "Full Stack Development"
+  ],
+
+  mission: "Build impactful tech products combining hardware + software"
+}
+
+export default new ProjectLab();
